@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Omdena_projects on AI and Data Solutions for your Organization</title>
+    <link>http://localhost:1313/omdena_projects/</link>
+    <description>Recent content in Omdena_projects on AI and Data Solutions for your Organization</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/omdena_projects/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>http://localhost:1313/omdena_projects/elderly/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/omdena_projects/elderly/</guid>
+      <description>&lt;p&gt;Local project for Elderly Wellbeing with IoT.  Click here for the &lt;a href=&#34;http://localhost:1313/omdena_projects/elderly_en&#34;&gt;English version&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Elderly_JP&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/eld_poster_japanese.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/omdena_projects/elderly_en/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/omdena_projects/elderly_en/</guid>
+      <description>&lt;p&gt;Local project for Elderly Wellbeing with IoT.  Click here for the &lt;a href=&#34;http://localhost:1313/omdena_projects/elderly&#34;&gt;Japanese version&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;elderly_EN&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/eld_poster_english.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/omdena_projects/inprogress/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/omdena_projects/inprogress/</guid>
+      <description>&lt;p&gt;In progress - come back later&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/omdena_projects/nat_disasters/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/omdena_projects/nat_disasters/</guid>
+      <description>&lt;p&gt;Local project for Finding Safe Pathways after Disaster.  Click here for the &lt;a href=&#34;http://localhost:1313/omdena_projects/nat_disasters_en&#34;&gt;English version&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Earthquakes_JP&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/poster_japanese.jfif&#34;&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/omdena_projects/nat_disasters_en/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/omdena_projects/nat_disasters_en/</guid>
+      <description>&lt;p&gt;Local project for Finding Safe Pathways after Disaster.  Click here for the &lt;a href=&#34;http://localhost:1313/omdena_projects/nat_disasters&#34;&gt;Japanese version&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Earthquakes_JP&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/1_poster_english.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

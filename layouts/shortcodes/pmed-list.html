@@ -1,0 +1,23 @@
+<!-- layouts/shortcodes/pmed-list.html -->
+<section class="serv-row" style="display:flex;flex-direction:row;justify-content:center;align-items:flex-start;gap:2.5rem;margin:2.5rem 0;flex-wrap:nowrap;">
+  {{- $items := where .Site.RegularPages "Section" "pmed" -}}
+  {{- range $items }}
+    <div class="serv-item" style="flex:0 0 280px;min-width:180px;max-width:320px;text-align:left;">
+      {{ with .Params.image }}
+        <img src="{{ . }}" alt="{{ $.Title }}" style="width:64px;height:64px;object-fit:cover;border-radius:8px;display:block;margin-bottom:0.75rem;">
+      {{ end }}
+      <h3 style="margin:0 0 0.5rem;font-size:1.2rem;">{{ .Title }}</h3>
+      <p style="margin:0;color:#555;line-height:1.45;">{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</p>
+    </div>
+  {{- end }}
+</section>
+
+<!-- Responsive fallback -->
+<style>
+@media (max-width: 780px) {
+  .serv-row { display: block !important; }
+  .serv-row .serv-item { margin-bottom: 1.25rem; width: 100% !important; }
+}
+</style>
+
+

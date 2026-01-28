@@ -1,0 +1,89 @@
+.services-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 3rem;
+  margin: 3rem 0;
+}
+
+.service-item {
+  flex: 1;
+  min-width: 200px;
+  max-width: 300px;
+  text-align: left;
+}
+
+.service-item h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.service-item p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+nav ul {
+  display: flex;
+  justify-content: centered;
+}
+
+.home nav ul {
+  justify-content: center;
+}
+
+.column {
+  text-align: center;
+}
+
+
+@media (max-width: 768px) {
+  .services-row {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
+
+.icon {
+  display: inline-block;
+  width: 0.4em;          /* change to make it smaller/bigger */
+  height: 0.4em;
+  vertical-align: middle;
+}
+
+
+.svg {
+  display: inline-block;
+  width: 1em;          /* change to make it smaller/bigger */
+  height: 1em;
+  vertical-align: middle;
+}
+
+.svg-icon svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.svg-icon {
+  display: block; /* or inline-block if needed */
+}
+
+.icon-block p {
+  -webkit-line-clamp: unset;
+  max-height: none;
+  overflow: visible;
+  white-space: normal;
+}
+
+
+
+
+
+
+
+

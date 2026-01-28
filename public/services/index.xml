@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI and Data Solutions for your Organization</title>
+    <link>http://localhost:1313/services/</link>
+    <description>Recent content on AI and Data Solutions for your Organization</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/services/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data and Cloud Consultancy</title>
+      <link>http://localhost:1313/services/data/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/services/data/</guid>
+      <description>&lt;div style=&#34;width: 8em; &#34; class=&#34;svg-icon&#34;&gt;
+    &lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; fill=&#34;none&#34; viewBox=&#34;0 0 14 14&#34; id=&#34;Image-Blur--Streamline-Core-Neon&#34; &gt;
+  &lt;desc&gt;
+    Image Blur Streamline Icon: https://streamlinehq.com
+  &lt;/desc&gt;
+  &lt;g id=&#34;image-blur&#34;&gt;
+    &lt;path id=&#34;Vector&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M7 13.5c3.5899 0 6.5 -2.9101 6.5 -6.5C13.5 3.41015 10.5899 0.5 7 0.5 3.41015 0.5 0.5 3.41015 0.5 7c0 3.5899 2.91015 6.5 6.5 6.5Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;g id=&#34;Group 2626&#34;&gt;
+      &lt;path id=&#34;Vector_2&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5415 2.89551c-0.06903 0 -0.125 -0.05597 -0.125 -0.125 0 -0.06904 0.05597 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_3&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5415 2.89551c0.06904 0 0.125 -0.05597 0.125 -0.125 0 -0.06904 -0.05596 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2636&#34;&gt;
+      &lt;path id=&#34;Vector_4&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.4585 2.89551c-0.06904 0 -0.125 -0.05597 -0.125 -0.125 0 -0.06904 0.05596 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_5&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.4585 2.89551c0.06903 0 0.125 -0.05597 0.125 -0.125 0 -0.06904 -0.05597 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2637&#34;&gt;
+      &lt;path id=&#34;Vector_6&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5415 11.354c-0.06903 0 -0.125 -0.056 -0.125 -0.125s0.05597 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_7&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5415 11.354c0.06904 0 0.125 -0.056 0.125 -0.125s-0.05596 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2639&#34;&gt;
+      &lt;path id=&#34;Vector_8&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M2.771 5.66699c-0.06904 0 -0.125 -0.05596 -0.125 -0.125 0 -0.06903 0.05596 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_9&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M2.771 5.66699c0.06903 0 0.125 -0.05596 0.125 -0.125 0 -0.06903 -0.05597 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2640&#34;&gt;
+      &lt;path id=&#34;Vector_10&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M2.771 8.58301c-0.06904 0 -0.125 -0.05597 -0.125 -0.125 0 -0.06904 0.05596 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_11&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M2.771 8.58301c0.06903 0 0.125 -0.05597 0.125 -0.125 0 -0.06904 -0.05597 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2641&#34;&gt;
+      &lt;path id=&#34;Vector_12&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M11.229 5.66699c-0.069 0 -0.125 -0.05596 -0.125 -0.125 0 -0.06903 0.056 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_13&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M11.229 5.66699c0.069 0 0.125 -0.05596 0.125 -0.125 0 -0.06903 -0.056 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2642&#34;&gt;
+      &lt;path id=&#34;Vector_14&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M11.229 8.58301c-0.069 0 -0.125 -0.05597 -0.125 -0.125 0 -0.06904 0.056 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_15&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M11.229 8.58301c0.069 0 0.125 -0.05597 0.125 -0.125 0 -0.06904 -0.056 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2638&#34;&gt;
+      &lt;path id=&#34;Vector_16&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.4585 11.354c-0.06904 0 -0.125 -0.056 -0.125 -0.125s0.05596 -0.125 0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_17&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.4585 11.354c0.06903 0 0.125 -0.056 0.125 -0.125s-0.05597 -0.125 -0.125 -0.125&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2649&#34;&gt;
+      &lt;path id=&#34;Vector_18&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5 5.79199c-0.13807 0 -0.25 -0.11193 -0.25 -0.25s0.11193 -0.25 0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_19&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5 5.79199c0.13807 0 0.25 -0.11193 0.25 -0.25s-0.11193 -0.25 -0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2650&#34;&gt;
+      &lt;path id=&#34;Vector_20&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.521 5.79199c-0.13807 0 -0.25 -0.11193 -0.25 -0.25s0.11193 -0.25 0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_21&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.521 5.79199c0.13807 0 0.25 -0.11193 0.25 -0.25s-0.11193 -0.25 -0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2651&#34;&gt;
+      &lt;path id=&#34;Vector_22&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5 8.70801c-0.13807 0 -0.25 -0.11193 -0.25 -0.25s0.11193 -0.25 0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_23&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5 8.70801c0.13807 0 0.25 -0.11193 0.25 -0.25s-0.11193 -0.25 -0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+    &lt;g id=&#34;Group 2652&#34;&gt;
+      &lt;path id=&#34;Vector_24&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.521 8.70801c-0.13807 0 -0.25 -0.11193 -0.25 -0.25s0.11193 -0.25 0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+      &lt;path id=&#34;Vector_25&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M8.521 8.70801c0.13807 0 0.25 -0.11193 0.25 -0.25s-0.11193 -0.25 -0.25 -0.25&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;Data&lt;/strong&gt; audits, enrichment, &lt;strong&gt;pipeline&lt;/strong&gt; automation and &lt;strong&gt;Cloud&lt;/strong&gt; and &lt;strong&gt;AI&lt;/strong&gt; integration to modernise platforms and enable scalable, intelligent solutions&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ML and AI Engineering</title>
+      <link>http://localhost:1313/services/eng/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/services/eng/</guid>
+      <description>&lt;div style=&#34;width: 8em; &#34; class=&#34;svg-icon&#34;&gt;
+    &lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; fill=&#34;none&#34; viewBox=&#34;0 0 14 14&#34; id=&#34;Ai-Chip-Spark--Streamline-Core-Neon&#34; &gt;
+  &lt;desc&gt;
+    Ai Chip Spark Streamline Icon: https://streamlinehq.com
+  &lt;/desc&gt;
+  &lt;g id=&#34;ai-chip-spark--chip-processor-artificial-intelligence-ai&#34;&gt;
+    &lt;path id=&#34;Vector 893&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m2.125 8.98608 -1.625 0&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 896&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m13.5 8.98608 -1.625 0&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 895&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m2.125 5.01392 -1.625 0&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 897&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m13.5 5.01392 -1.625 0&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 898&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m5.01392 2.125 0 -1.625&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 899&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m5.01392 13.5 0 -1.625&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 900&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m8.98608 2.125 0 -1.625&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 901&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m8.98608 13.5 0 -1.625&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M10.7917 2.125H3.20833c-0.59831 0 -1.08333 0.48502 -1.08333 1.08333v7.58337c0 0.5983 0.48502 1.0833 1.08333 1.0833h7.58337c0.5983 0 1.0833 -0.485 1.0833 -1.0833V3.20833c0 -0.59831 -0.485 -1.08333 -1.0833 -1.08333Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 2137&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M4.70733 7.25067c-0.27644 -0.0489 -0.27644 -0.45244 0 -0.50134 1.0015 -0.17717 1.79806 -0.95285 2.01544 -1.96263l0.01666 -0.0774c0.05981 -0.27782 0.44883 -0.27955 0.51103 -0.00227l0.02023 0.0902c0.22543 1.00501 1.0222 1.77414 2.02092 1.95082 0.27785 0.04915 0.27785 0.45475 0 0.5039 -0.99872 0.17668 -1.79549 0.94581 -2.02092 1.95082l-0.02023 0.0902c-0.0622 0.27728 -0.45122 0.27555 -0.51103 -0.00227l-0.01666 -0.0774c-0.21738 -1.00977 -1.01394 -1.78546 -2.01544 -1.96263Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;From proven &lt;strong&gt;Machine Learning&lt;/strong&gt; methods to the latest &lt;strong&gt;Generative AI&lt;/strong&gt; models, custom solutions that solve challenges and add value to your organization.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Project Delivery and Training</title>
+      <link>http://localhost:1313/services/edu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/services/edu/</guid>
+      <description>&lt;div style=&#34;width: 8em; &#34; class=&#34;svg-icon&#34;&gt;
+    &lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; fill=&#34;none&#34; viewBox=&#34;0 0 14 14&#34; id=&#34;Class-Lesson--Streamline-Core-Neon&#34; &gt;
+  &lt;desc&gt;
+    Class Lesson Streamline Icon: https://streamlinehq.com
+  &lt;/desc&gt;
+  &lt;g id=&#34;class-lesson--class-lesson-education-teacher&#34;&gt;
+    &lt;path id=&#34;Vector&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M4 4c0.82843 0 1.5 -0.67157 1.5 -1.5S4.82843 1 4 1s-1.5 0.67157 -1.5 1.5S3.17157 4 4 4Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 3812&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M1 9.25h1.5L3 13h2.5L6 6.25h2.375c0.62132 0 1.125 -0.50368 1.125 -1.125S8.99632 4 8.375 4H4C2.34315 4 1 5.34315 1 7v2.25Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector 3813&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M7.5 1H12c0.5523 0 1 0.44772 1 1v6c0 0.55228 -0.4477 1 -1 1H8&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;Project Delivery and Training&lt;/strong&gt; for maximizing Data and AI value, enabling AI-driven sustainability, and empowering teams through skills development.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

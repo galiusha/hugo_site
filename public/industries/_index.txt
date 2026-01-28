@@ -1,0 +1,8 @@
++++
+draft = true
+title = "Sectors"
+layout = "single"
++++
+
+
+I have worked with the following types of clients

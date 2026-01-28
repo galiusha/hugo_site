@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Blogs on AI and Data Solutions for your Organization</title>
+    <link>http://localhost:1313/blog/</link>
+    <description>Recent content in Blogs on AI and Data Solutions for your Organization</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ESG Reporting and Compliance</title>
+      <link>http://localhost:1313/blog/esg_blog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/esg_blog/</guid>
+      <description>&lt;p&gt;When I was teaching a group of international MBA students about AI and Sustainable Development Goals (SDG) a couple of months ago, I became interested in SDG reporting. At the time we briefly covered sustainability initiatives like United Nations Global Compact, which promoted transparency and accountability, and the super-comprehensive SDG reporting portal UNStats &lt;a href=&#34;https://unstats.un.org/sdgs/dataportal&#34;&gt;https://unstats.un.org/sdgs/dataportal&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Now I’m learning more about the different standards and frameworks for Environmental, Social, and Governance (ESG) reporting and compliance thanks to The ESG Institute.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Teaching with UNITAR</title>
+      <link>http://localhost:1313/blog/hiro_blog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/hiro_blog/</guid>
+      <description>&lt;p&gt;You may know me from my work as a Machine Learning Engineer or as a Project Manager, but there’s a third side I enjoy the most - I jump at every opportunity to teach!&lt;/p&gt;
+&lt;p&gt;In July I had the amazing privilege to be invited to teach a class of MBA students in the iconic city of Hiroshima as a part of a programme delivered by United Nations Institute for Training and Research (UNITAR). My lectures focused on the challenges of building AI for Good and the importance of partnerships in delivering the UN’s Sustainable Development Goals (SDG).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Welcome</title>
+      <link>http://localhost:1313/blog/welcome_blog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/welcome_blog/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;I am an &lt;strong&gt;AI Engineer, Data Consultant&lt;/strong&gt; and &lt;strong&gt;Educator&lt;/strong&gt; for &lt;em&gt;purpose-driven&lt;/em&gt; organizations.
+My objective is to harness &lt;strong&gt;AI and cloud&lt;/strong&gt; solutions to drive &lt;strong&gt;innovation, efficiency&lt;/strong&gt; and &lt;strong&gt;social impact&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

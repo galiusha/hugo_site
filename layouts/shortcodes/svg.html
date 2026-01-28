@@ -1,0 +1,5 @@
+<div style="width: {{ .Get "width" | default "8em" }}; " class="{{ .Get "class" | default "svg-icon" }}">
+    {{ partial (printf "icons/%s.svg" (.Get 0)) . }}
+</div>
+
+

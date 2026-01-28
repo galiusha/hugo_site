@@ -1,0 +1,10 @@
+{{ $src := .Get "src" }}
+{{ $class := .Get "class" | default "svg-icon" }}
+{{ $width := .Get "width" | default "auto" }}
+{{ $height := .Get "height" | default "auto" }}
+
+{{ $svg := readFile (printf "assets/%s" $src) | safeHTML }}
+
+<span class="{{ $class }}" style="display:inline-block; width:{{ $width }}; height:{{ $height }};">
+  {{ $svg }}
+</span>

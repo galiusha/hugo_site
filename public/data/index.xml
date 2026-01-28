@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Data on AI and Data Solutions for your Organization</title>
+    <link>http://localhost:1313/data/</link>
+    <description>Recent content in Data on AI and Data Solutions for your Organization</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/data/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>http://localhost:1313/data/cloud/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/data/cloud/</guid>
+      <description>&lt;div style=&#34;width: 8em; &#34; class=&#34;svg-icon&#34;&gt;
+    &lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; fill=&#34;none&#34; viewBox=&#34;0 0 14 14&#34; id=&#34;Cloud-Share--Streamline-Core-Neon&#34; &gt;
+  &lt;desc&gt;
+    Cloud Share Streamline Icon: https://streamlinehq.com
+  &lt;/desc&gt;
+  &lt;g id=&#34;cloud-share--cloud-network-internet-server-share&#34;&gt;
+    &lt;path id=&#34;Vector&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M12.3241 9.13484c0.0935 -0.06487 0.1832 -0.1358 0.2686 -0.21257 0.498 -0.44749 0.8146 -1.06205 0.8899 -1.72731 0.0753 -0.66526 -0.0959 -1.33504 -0.4813 -1.88251 -0.3854 -0.54747 -0.9581 -0.93462 -1.6098 -1.08815 -0.045 -0.01344 -0.0852 -0.03946 -0.1159 -0.07501 -0.0308 -0.03555 -0.0506 -0.07914 -0.0574 -0.12563 -0.0805 -0.88287 -0.4613 -1.71144 -1.0789 -2.34754C9.52182 1.04002 8.70489 0.634848 7.82479 0.528169 6.94469 0.421491 6.05462 0.619753 5.303 1.08989c-0.75161 0.47015 -1.31933 1.18375 -1.60849 2.02181 -0.01914 0.03908 -0.04905 0.07186 -0.08622 0.09449 -0.03717 0.02262 -0.08003 0.03414 -0.12353 0.03318 -0.41917 0.02815 -0.82868 0.13858 -1.20517 0.32498 -0.37648 0.18641 -0.71257 0.44515 -0.98906 0.76144 -0.558401 0.63879 -0.840176 1.47323 -0.783337 2.31977 0.056839 0.84654 0.447636 1.63583 1.086417 2.19423 0.05492 0.04801 0.11129 0.09398 0.16899 0.13786&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Ellipse 1773&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M6.00008 10.2917c0 0.6443 -0.52233 1.1666 -1.16667 1.1666 -0.64433 0 -1.16666 -0.5223 -1.16666 -1.1666 0 -0.64437 0.52233 -1.1667 1.16666 -1.1667 0.64434 0 1.16667 0.52233 1.16667 1.1667Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Ellipse 1774&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M10.3331 8.25004c0 0.64433 -0.52235 1.16667 -1.16668 1.16667s-1.16666 -0.52234 -1.16666 -1.16667c0 -0.64433 0.52233 -1.16667 1.16666 -1.16667 0.64433 0 1.16668 0.52234 1.16668 1.16667Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Ellipse 1775&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M10.3331 12.3333c0 -0.6443 -0.52235 -1.1666 -1.16668 -1.1666s-1.16666 0.5223 -1.16666 1.1666c0 0.6444 0.52233 1.1667 1.16666 1.1667 0.64433 0 1.16668 -0.5223 1.16668 -1.1667Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Subtract&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m8.15829 8.83789 -2.32528 0.86578&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Subtract_2&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;m8.15829 11.7453 -2.32528 -0.8658&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;_______CLOUD  CAPABILITY_______&lt;/strong&gt; to integrate systems, improve responsiveness and scale efficiency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/data/data_assets/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/data/data_assets/</guid>
+      <description>&lt;div style=&#34;width: 8em; &#34; class=&#34;svg-icon&#34;&gt;
+    &lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; fill=&#34;none&#34; viewBox=&#34;0 0 14 14&#34; id=&#34;Dashboard-3--Streamline-Core-Neon&#34;&gt;
+  &lt;desc&gt;
+    Dashboard 3 Streamline Icon: https://streamlinehq.com
+  &lt;/desc&gt;
+  &lt;g id=&#34;dashboard-3--app-application-dashboard-home-layout-vertical&#34;&gt;
+    &lt;path id=&#34;Vector&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M12.5 6h-4c-0.27614 0 -0.5 0.22386 -0.5 0.5v6c0 0.2761 0.22386 0.5 0.5 0.5h4c0.2761 0 0.5 -0.2239 0.5 -0.5v-6c0 -0.27614 -0.2239 -0.5 -0.5 -0.5Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector_2&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M12.5 1h-4c-0.27614 0 -0.5 0.22386 -0.5 0.5v2.01c0 0.27614 0.22386 0.5 0.5 0.5h4c0.2761 0 0.5 -0.22386 0.5 -0.5V1.5c0 -0.27614 -0.2239 -0.5 -0.5 -0.5Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector_3&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5 1h-4c-0.27614 0 -0.5 0.22386 -0.5 0.5v6c0 0.27614 0.22386 0.5 0.5 0.5h4c0.27614 0 0.5 -0.22386 0.5 -0.5v-6c0 -0.27614 -0.22386 -0.5 -0.5 -0.5Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Vector_4&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.5 9.98999h-4c-0.27614 0 -0.5 0.22381 -0.5 0.50001v2.01c0 0.2761 0.22386 0.5 0.5 0.5h4c0.27614 0 0.5 -0.2239 0.5 -0.5v-2.01c0 -0.2762 -0.22386 -0.50001 -0.5 -0.50001Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;___&lt;strong&gt;UNLOCKED  DATA  ASSETS&lt;/strong&gt;___ to turn internal and open-source data into actionable intelligence&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/data/enable_ai/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/data/enable_ai/</guid>
+      <description>&lt;div style=&#34;width: 8em; &#34; class=&#34;svg-icon&#34;&gt;
+    &lt;svg xmlns=&#34;http://www.w3.org/2000/svg&#34; fill=&#34;none&#34; viewBox=&#34;0 0 14 14&#34; id=&#34;Brain-Cognitive--Streamline-Core-Neon&#34; &gt;
+  &lt;desc&gt;
+    Brain Cognitive Streamline Icon: https://streamlinehq.com
+  &lt;/desc&gt;
+  &lt;g id=&#34;brain-cognitive--health-medical-brain-cognitive-specialities&#34;&gt;
+    &lt;path id=&#34;Vector&#34; stroke=&#34;#c71dff&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M9.5 13.5V11h2c0.2652 0 0.5196 -0.1054 0.7071 -0.2929 0.1875 -0.1876 0.2929 -0.4419 0.2929 -0.70714v-4c-0.0002 -0.97748 -0.2609 -1.93724 -0.7552 -2.7805 -0.4943 -0.84326 -1.2045 -1.53954 -2.0573 -2.01717C8.83466 0.724665 7.86995 0.482948 6.89266 0.502024c-0.97728 0.019077 -1.93183 0.298258 -2.76538 0.808806 -0.83354 0.51054 -1.51596 1.23401 -1.97702 2.09591 -0.46105 0.86191 -0.68407 1.83112 -0.64611 2.80785 0.03797 0.97674 0.33555 1.92571 0.86211 2.74923C2.89282 9.78734 3.62934 10.4556 4.5 10.9v2.6&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+    &lt;path id=&#34;Ellipse 53&#34; stroke=&#34;#000cfe&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; d=&#34;M5.49996 3.31152c-1.3795 0.79646 -1.95344 2.45235 -1.43598 3.90087 0.11948 0.33445 0.48048 0.50263 0.82378 0.41169 1.73703 -0.46016 3.5056 -1.70493 4.58006 -2.67543 0.28467 -0.25713 0.3436 -0.68683 0.09002 -0.97465 -1.00111 -1.13628 -2.69593 -1.4488 -4.05788 -0.66248Z&#34; stroke-width=&#34;1&#34;&gt;&lt;/path&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;__AI-READY ARCHITECTURES__&lt;/strong&gt; to apply the latest models and solutions.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

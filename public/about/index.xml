@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI and Data Solutions for your Organization</title>
+    <link>http://localhost:1313/about/</link>
+    <description>Recent content on AI and Data Solutions for your Organization</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/about/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data and AI Engineer</title>
+      <link>http://localhost:1313/about/me3---me1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/me3---me1/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Profile_image&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/profile_image.jpeg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;As a Data and AI Engineer, my expertise spans from classic machine learning and analytics to the latest generative AI technologies.&lt;/p&gt;
+&lt;p&gt;A few projects that illustrate my work in action:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Watch me talk about AI in Education at &lt;a href=&#34;https://www.youtube.com/watch?v=WyHPyWrvAts&#34;&gt;deeplearning.ai’s AI x Real World event&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Go through my lecture about evaluating generative AI applications from &lt;a href=&#34;http://localhost:1313/omdena_projects/inprogress&#34;&gt;Tokyo Test Fest&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Researcher and Educator</title>
+      <link>http://localhost:1313/about/me3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/me3/</guid>
+      <description>&lt;p&gt;As a Researcher, I am a co-author of papers in the fields of Learning Analytics &lt;a href=&#34;https://oro.open.ac.uk/48922/&#34;&gt;[1]&lt;/a&gt;,&lt;a href=&#34;https://oro.open.ac.uk/49427/&#34;&gt;[2]&lt;/a&gt;,&lt;a href=&#34;https://learning-analytics.info/index.php/JLA/article/view/6682&#34;&gt;[3]&lt;/a&gt; and Natural Language Processing &lt;a href=&#34;https://www.sciencedirect.com/science/article/pii/S1389934121002306&#34;&gt;[4]&lt;/a&gt;,&lt;a href=&#34;https://arxiv.org/abs/2201.07105&#34;&gt;[5]&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;OU photo&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/OU_resized.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;As an Educator, besides teaching professionals and MBA students on how to use &lt;a href=&#34;https://nerps.org/wp-content/uploads/2025/07/HO-Leading-the-Future-with-Sustainable-Solutions-4July2025a.pdf&#34;&gt;AI for Good&lt;/a&gt;, I have taught foundational and specialized Data Science.&lt;/p&gt;
+&lt;p&gt;You can sample my teaching:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Go through my Introduction to &lt;a href=&#34;https://github.com/galiusha/geodata&#34;&gt;Geospatial Data Git repo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Check the outline of my &lt;a href=&#34;http://localhost:1313/omdena_projects/inprogress&#34;&gt;AI for Good lectures&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Tech for Good Leader</title>
+      <link>http://localhost:1313/about/me3---me2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/me3---me2/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;hiroshima_photo&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/hiroshima_pic.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;As a community AI for Good leader, my experience spans from leading local AI for Good initiatives to being invited by the UN’s UNITAR to teach at its &lt;a href=&#34;https://nerps.org/wp-content/uploads/2025/07/HO-Leading-the-Future-with-Sustainable-Solutions-4July2025a.pdf&#34;&gt;Hiroshima Residential Programme&lt;/a&gt;. I am also a &lt;a href=&#34;https://www.omdena.com/blog/mentoring-and-hands-on-data-science-career-advice&#34;&gt;mentor for careers in tech&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Among the projects I have led are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Japan project for &lt;a href=&#34;http://localhost:1313/omdena_projects/nat_disasters&#34;&gt;Finding Paths to Safety Following Natural Disasters&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Japan project for &lt;a href=&#34;http://localhost:1313/omdena_projects/elderly&#34;&gt;Monitoring the Wellbeing of the Elderly&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

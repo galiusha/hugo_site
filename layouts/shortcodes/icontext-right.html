@@ -1,0 +1,12 @@
+<div style="display:flex;align-items:flex-start;gap:1rem;flex-direction:row-reverse;">
+  <div style="width:144px;flex-shrink:0;">
+    {{ partial (printf "icons/%s.svg" (.Get 0)) . }}
+  </div>
+  <div style="flex:1;min-width:0;">
+    {{ .Inner | markdownify }}
+  </div>
+</div>
+
+
+
+
