@@ -14,5 +14,5 @@ As an Educator, besides teaching professionals and MBA students on how to use [A
 
 You can sample my teaching:
 - Go through my Introduction to [Geospatial Data Git repo](https://github.com/galiusha/geodata)
-- Check the outline of my [AI for Good lectures](/omdena_projects/inprogress)
+- Check the outline of my [AI for Good lectures](https://medium.com/@galiusha/ai-meets-the-sdgs-turning-tech-to-impact-f4de3cc3ed20)
 

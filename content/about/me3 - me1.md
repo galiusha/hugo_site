@@ -13,4 +13,4 @@ A few projects that illustrate my work in action:
 
 - Watch me talk about AI in Education at [deeplearning.ai’s AI x Real World event](https://www.youtube.com/watch?v=WyHPyWrvAts) 
 
-- Go through my lecture about evaluating generative AI applications from [Tokyo Test Fest](/omdena_projects/inprogress)
+- Go through my lecture about evaluating generative AI applications from [Tokyo Test Fest](https://medium.com/@galiusha/testing-isnt-enough-how-to-really-evaluate-large-language-models-72a87591852e)
